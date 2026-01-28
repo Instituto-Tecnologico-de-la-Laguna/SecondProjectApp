@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             btnMensaje = new Button();
+            btnOtro = new Button();
             SuspendLayout();
             // 
             // btnMensaje
@@ -41,11 +42,22 @@
             btnMensaje.UseVisualStyleBackColor = true;
             btnMensaje.Click += btnMensaje_Click;
             // 
+            // btnOtro
+            // 
+            btnOtro.Location = new Point(201, 116);
+            btnOtro.Name = "btnOtro";
+            btnOtro.Size = new Size(112, 34);
+            btnOtro.TabIndex = 1;
+            btnOtro.Text = "Otro Boton";
+            btnOtro.UseVisualStyleBackColor = true;
+            btnOtro.Click += btnOtro_Click;
+            // 
             // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(530, 174);
+            Controls.Add(btnOtro);
             Controls.Add(btnMensaje);
             Name = "frmPrincipal";
             Text = "Menu";
@@ -55,5 +67,6 @@
         #endregion
 
         private Button btnMensaje;
+        private Button btnOtro;
     }
 }
